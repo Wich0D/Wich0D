@@ -2,7 +2,7 @@
 
 A Full Stack Developer and Tech Enthusiast passionate about building web applications, analyzing data, and exploring interactive 3D environments.
 
-🌐 **[Visit my Portfolio](https://wich0d.vercel.app/)** | 🛠️ **[Explore my Tech Stack](https://wich0d.vercel.app/#tech_stack)**
+🌐 **[Visit my Portfolio](https://wich0d.vercel.app/)**
 
 ---
 
